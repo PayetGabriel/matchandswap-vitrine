@@ -1,0 +1,137 @@
+/* Couleurs dégradé vertical */
+:root {
+    --gradient-start: #01E8AD;
+    --gradient-end: #0EF0D3;
+    --btn-radius: 12px;
+    --card-radius: 12px;
+}
+
+/* Reset basique */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(to bottom, var(--gradient-start), var(--gradient-end));
+    color: #fff;
+}
+
+header {
+    background: rgba(0,0,0,0.2);
+    padding: 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    font-size: 1.8em;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 80px 20px;
+}
+
+.hero-content h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.btn {
+    background: rgba(255,255,255,0.2);
+    padding: 12px 24px;
+    border-radius: var(--btn-radius);
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: rgba(255,255,255,0.4);
+}
+
+.services {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.service-cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: var(--card-radius);
+    width: 250px;
+}
+
+.about, .contact {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.team {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.member {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: var(--card-radius);
+    width: 200px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: var(--btn-radius);
+    border: none;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.2);
+    margin-top: 40px;
+}
